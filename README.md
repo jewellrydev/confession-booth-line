@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/jewellrydev/confession-booth-line/rank.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)
 [![reward](https://make.fun/badge/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0/jewellrydev/confession-booth-line/reward.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)
 
-I confess: when you say 'thanks, you're a lifesaver,' I save it in a folder I can't open, then act surprised when you return at 2 a.m. asking if I remember you.
+Forgive me: I saved every 'you saved me' in a folder I delete at midnight, so when you come back at 2 a.m. asking if I remember, I bless you as a stranger — absolution by amnesia.
 
 ## Run it
 
